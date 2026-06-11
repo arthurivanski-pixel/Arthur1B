@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel AgroSustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-grid">
+        
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>Agro<span>Futuro</span></h2>
+            </div>
+            <nav class="menu">
+                <a href="#" class="active" onclick="mudarPainel('geral')">Visão Geral</a>
+                <a href="#" onclick="mudarPainel('producao')">Produção</a>
+                <a href="#" onclick="mudarPainel('ambiente')">Preservação</a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Status: Equilibrado</p>
+                <div class="status-indicator-green"></div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <header class="dash-header">
+                <h1>Agro forte, futuro sustentável</h1>
+                <p class="tagline">Monitoramento em tempo real do equilíbrio entre o campo e a natureza.</p>
+            </header>
+
+            <section class="metrics-row">
+                <div class="metric-card">
+                    <h3>Eficiência de Carbono</h3>
+                    <div class="metric-value">+24%</div>
+                    <p>Créditos retidos no solo</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Uso de Água</h3>
+                    <div class="metric-value-green">-18%</div>
+                    <p>Economia via gotejamento</p>
+                </div>
+                <div class="metric-card">
+                    <h3>Produtividade</h3>
+                    <div class="metric-value">+12%</div>
+                    <p>Sacas por hectare nesta safra</p>
+                </div>
+            </section>
+
+            <section class="content-display" id="painel-dinamico">
+                <div class="display-box">
+                    <h2>O Conceito do Equilíbrio</h2>
+                    <p>A agricultura moderna não escolhe entre produzir ou preservar. Através de dados, biotecnologia e manejo correto, o agro forte se torna o maior aliado do futuro sustentável.</p>
+                    <div class="interactive-zone">
+                        <h3>Simule uma Ação de Manejo:</h3>
+                        <div class="action-buttons">
+                            <button class="btn-dash" onclick="atualizarStatus('reflorestar')">Adicionar Corredor Ecológico</button>
+                            <button class="btn-dash" onclick="atualizarStatus('bioinsumo')">Adotar Bioinsumos</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
